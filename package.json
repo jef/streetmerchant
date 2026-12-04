@@ -57,7 +57,7 @@
     "pushover-notifications": "^1.2.2",
     "redis": "^3.1.2",
     "top-user-agents": "^1.0.37",
-    "twilio": "^3.71.1",
+    "twilio": "^4.0.0",
     "twitter": "^1.7.1",
     "winston": "^3.3.3"
   },
